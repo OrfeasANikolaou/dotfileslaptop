@@ -48,6 +48,7 @@ mako >/dev/null 2>&1 &
 # 	resume 'wlopm --on \*' \
 # 	before-sleep 'swaylock -f -c 000000' >/dev/null 2>&1 &
 
+udiskie &
 
 swayidle -w \
   timeout 2 'wtype -M win -M alt o -p o -m alt -m win' \
